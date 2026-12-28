@@ -1,209 +1,126 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex, nofollow">
-    <meta name="theme-color" content="#170a10">
-    <meta name="description" content="A little love story, made just for Anna.">
-    <title>For Lasty, with love</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
-  </head>
-  <body class="is-locked">
-    <div class="grain" aria-hidden="true"></div>
-    <div class="ambient ambient--one" aria-hidden="true"></div>
-    <div class="ambient ambient--two" aria-hidden="true"></div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1d2346">
+  <title>For Lasty, with love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<main class="stage" id="stage">
+  <div class="bars" id="bars" aria-hidden="true"></div>
 
-    <main>
-      <section class="intro" id="intro" aria-labelledby="intro-title">
-        <div class="intro-stars" aria-hidden="true"></div>
-        <div class="intro-content">
-          <p class="eyebrow intro-eyebrow">A little something, just for you</p>
-          <h1 id="intro-title">Someone has something<br>special for you<span>.</span></h1>
-          <div class="envelope" aria-hidden="true">
-            <div class="envelope__letter"><span>for my Lasty</span><i>♥</i></div>
-            <div class="envelope__body"></div>
-            <div class="envelope__flap"></div>
-            <div class="envelope__seal">L</div>
-          </div>
-          <button class="button button--light" id="open-surprise" type="button">
-            Open your surprise, Lasty <span aria-hidden="true">♥</span>
-          </button>
-          <p class="intro-footnote">Best opened somewhere cosy.</p>
-        </div>
-        <span class="intro-orbit intro-orbit--one" aria-hidden="true"></span>
-        <span class="intro-orbit intro-orbit--two" aria-hidden="true"></span>
-      </section>
+  <section class="page cover red">
+    <h1>Someone has something special for you.</h1>
+    <button class="pill" type="button" data-next>Open your surprise, Lasty ♥</button>
+    <p class="hand">Best opened somewhere cosy.</p>
+  </section>
 
-      <div class="experience" id="experience" aria-hidden="true">
-        <header class="site-header">
-          <a class="wordmark" href="#home" aria-label="For Lasty, with love">L<span>♥</span></a>
-          <p>Made with love, for Anna</p>
-          <a class="header-link" href="#letter">A little love note <span>↗</span></a>
-        </header>
+  <section class="page photo">
+    <img src="images/1000244310.jpg" alt="Anna and Yugah sharing a sweet moment outdoors">
+    <div class="words">
+      <h2>Hello, Anna.<br>My beautiful<br>Mama Trevor.</h2>
+      <p>I made you a little corner of the world to remind you how loved you are.</p>
+    </div>
+  </section>
 
-        <section class="hero section-dark" id="home" tabindex="-1" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <p class="eyebrow reveal">A note for my favourite person</p>
-            <h2 id="hero-title" class="reveal">Hello, Anna<span class="rose">.</span><br><em>My beautiful</em><br><span class="script-font">Mama Trevor.</span></h2>
-            <p class="hero-subtitle reveal">I made you a little corner of the world<br>to remind you how loved you are.</p>
-            <a class="text-link reveal" href="#special">Come a little closer <span aria-hidden="true">↓</span></a>
-          </div>
-          <figure class="hero-photo photo-frame reveal">
-            <div class="photo-frame__image">
-              <img data-photo="hero" alt="Anna and Yugah sharing a sweet moment outdoors" fetchpriority="high">
-            </div>
-            <figcaption><span>my favourite view</span><span class="caption-heart">♥</span></figcaption>
-            <span class="photo-index">01 / us</span>
-          </figure>
-          <div class="hero-glow" aria-hidden="true"></div>
-          <div class="hero-scroll" aria-hidden="true"><span></span>scroll to feel the love</div>
-        </section>
+  <section class="page sky">
+    <h2>Have I ever told you how special you are?</h2>
+    <figure class="print">
+      <img src="images/1000286212(1).jpg" alt="Anna smiling in a red jersey">
+      <figcaption>simply, wonderfully you</figcaption>
+    </figure>
+  </section>
 
-        <section class="special section-cream" id="special" aria-labelledby="special-title">
-          <div class="section-heading">
-            <p class="eyebrow reveal">A little reminder</p>
-            <h2 id="special-title" class="reveal">Have I ever told you<br>how <em>special</em> you are?</h2>
-          </div>
-          <div class="special-layout">
-            <figure class="special-photo photo-frame reveal">
-              <div class="photo-frame__image">
-                <img data-photo="portrait" alt="Anna smiling in a red jersey" loading="lazy">
-              </div>
-              <figcaption><span>simply, wonderfully you</span><span class="caption-heart">♥</span></figcaption>
-            </figure>
-            <div class="love-lines">
-              <p class="love-line reveal"><span>01</span>You make ordinary moments extraordinary.</p>
-              <p class="love-line reveal"><span>02</span>Your smile has a way of making everything better.</p>
-              <p class="love-line reveal"><span>03</span>There is something about you that makes my world softer.</p>
-              <p class="love-line reveal"><span>04</span>I wouldn't trade having you in my life for anything.</p>
-              <p class="love-signature script-font reveal">And I mean every word.</p>
-            </div>
-          </div>
-        </section>
+  <section class="page gold">
+    <ul class="lines">
+      <li>You make ordinary moments extraordinary.</li>
+      <li>Your smile has a way of making everything better.</li>
+      <li>There is something about you that makes my world softer.</li>
+      <li>I wouldn't trade having you in my life for anything.</li>
+    </ul>
+    <p class="hand big">And I mean every word.</p>
+  </section>
 
-        <section class="memories section-dark" id="memories" aria-labelledby="memories-title">
-          <div class="section-heading section-heading--center">
-            <p class="eyebrow reveal">Little pieces of us</p>
-            <h2 id="memories-title" class="reveal">A few moments worth<br>keeping <em>forever.</em></h2>
-            <p class="section-intro reveal">The best memories don't need a grand occasion.<br>Sometimes, they just need you in them.</p>
-          </div>
-          <div class="scrapbook">
-            <figure class="memory-card memory-card--one reveal">
-              <div class="memory-photo photo-frame">
-                <div class="photo-frame__image"><img data-photo="memoryOne" alt="A candid moment together" loading="lazy"></div>
-                <span class="photo-stamp">a little joy</span>
-              </div>
-              <figcaption class="script-font">A moment to keep</figcaption>
-              <!-- Type your memory between the p tags below. Left empty, it stays hidden. -->
-              <p class="editable-caption"></p>
-            </figure>
-            <figure class="memory-card memory-card--two reveal">
-              <div class="memory-photo photo-frame">
-                <div class="photo-frame__image"><img data-photo="memoryTwo" alt="A cozy candid moment" loading="lazy"></div>
-                <span class="photo-stamp">our kind of magic</span>
-              </div>
-              <figcaption class="script-font">Right here, with you</figcaption>
-              <!-- Type your memory between the p tags below. Left empty, it stays hidden. -->
-              <p class="editable-caption"></p>
-            </figure>
-            <figure class="memory-card memory-card--three reveal">
-              <div class="memory-photo photo-frame">
-                <div class="photo-frame__image"><img data-photo="memoryThree" alt="Anna looking radiant" loading="lazy"></div>
-                <span class="photo-stamp">beautiful you</span>
-              </div>
-              <figcaption class="script-font">One of my favourites</figcaption>
-              <!-- Type your memory between the p tags below. Left empty, it stays hidden. -->
-              <p class="editable-caption"></p>
-            </figure>
-          </div>
-          <p class="memory-note script-font reveal">Some moments deserve to be kept a little closer to the heart.</p>
-        </section>
+  <!-- To add a memory, type between the <p class="memory"></p> tags. -->
+  <section class="page photo">
+    <img src="images/1000244364.jpg" alt="A candid moment together">
+    <div class="sky-words">
+      <h2>A few moments worth keeping forever.</h2>
+      <p>The best memories don't need a grand occasion. Sometimes, they just need you in them.</p>
+    </div>
+    <div class="words">
+      <p class="hand">A moment to keep</p>
+      <p class="memory"></p>
+    </div>
+  </section>
 
-        <section class="reasons section-blush" id="reasons" aria-labelledby="reasons-title">
-          <div class="section-heading section-heading--center">
-            <p class="eyebrow reveal">If you ever need reminding</p>
-            <h2 id="reasons-title" class="reveal">Reasons I <em>adore</em> you</h2>
-            <p class="section-intro reveal">Tap a card. There's a little something waiting on the other side.</p>
-          </div>
-          <div class="reason-grid">
-            <button class="reason-card reveal" type="button" aria-pressed="false">
-              <span class="reason-card__inner"><span class="reason-card__front"><i>01</i><b>Your smile</b><small>tap to turn</small></span><span class="reason-card__back">It can turn the most ordinary day into my favourite one.</span></span>
-            </button>
-            <button class="reason-card reveal" type="button" aria-pressed="false">
-              <span class="reason-card__inner"><span class="reason-card__front"><i>02</i><b>Your personality</b><small>tap to turn</small></span><span class="reason-card__back">Every little thing that makes you unmistakably, beautifully you.</span></span>
-            </button>
-            <button class="reason-card reveal" type="button" aria-pressed="false">
-              <span class="reason-card__inner"><span class="reason-card__front"><i>03</i><b>The little things</b><small>tap to turn</small></span><span class="reason-card__back">The thoughtful, caring details you may not even realise I notice.</span></span>
-            </button>
-            <button class="reason-card reveal" type="button" aria-pressed="false">
-              <span class="reason-card__inner"><span class="reason-card__front"><i>04</i><b>The way you feel</b><small>tap to turn</small></span><span class="reason-card__back">Like a deep breath, a safe place, and a reason to grin for no reason.</span></span>
-            </button>
-            <button class="reason-card reveal" type="button" aria-pressed="false">
-              <span class="reason-card__inner"><span class="reason-card__front"><i>05</i><b>All of you</b><small>tap to turn</small></span><span class="reason-card__back">Not just the easy-to-love parts. Every part. Always.</span></span>
-            </button>
-          </div>
-          <p class="cards-complete script-font" id="cards-complete" aria-live="polite"></p>
-        </section>
+  <section class="page photo">
+    <img src="images/1000277669(1).jpg" alt="A cosy candid moment">
+    <div class="words">
+      <p class="hand big">Right here, with you</p>
+      <p class="memory"></p>
+    </div>
+  </section>
 
-        <section class="playful section-dark" id="playful" aria-labelledby="playful-title">
-          <div class="playful-orbit" aria-hidden="true"></div>
-          <p class="eyebrow reveal">Between you and me</p>
-          <h2 id="playful-title" class="reveal">Hey Mama Trevor,<br>can I tell you <em>something?</em></h2>
-          <button class="button button--outline reveal" id="message-button" type="button">Tell me something! <span aria-hidden="true">✦</span></button>
-          <p class="playful-message script-font" id="playful-message" aria-live="polite">I have a few things on my mind...</p>
-          <div class="celebration-layer" id="celebration-layer" aria-hidden="true"></div>
-        </section>
+  <section class="page photo">
+    <img src="images/1000277671(1).jpg" alt="Anna looking radiant">
+    <div class="words">
+      <p class="hand big">One of my favourites</p>
+      <p class="memory"></p>
+      <p>Some moments deserve to be kept a little closer to the heart.</p>
+    </div>
+  </section>
 
-        <section class="letter-wrap section-blush" id="letter" aria-labelledby="letter-title">
-          <p class="eyebrow reveal">A few words from my heart</p>
-          <article class="letter reveal">
-            <div class="letter-flourish" aria-hidden="true">✳</div>
-            <p class="letter-kicker">for my Lasty, always</p>
-            <h2 id="letter-title">To my beautiful Anna<span>.</span></h2>
-            <div class="letter-copy" id="letter-copy" aria-live="polite">
-              <p>My beautiful Anna,</p>
-              <p>I hope you know how grateful I am that you're in my life. You bring a kind of warmth that stays with me long after the moment has passed. Even the simplest things feel a little brighter when I get to share them with you.</p>
-              <p>I admire your heart, your spirit, and all the little things that make you who you are. You make me laugh, you make me think, and somehow you make the world feel like a gentler place.</p>
-              <p>Whenever you need a reminder, come back to this: you are cherished, you are appreciated, and you are so very special to me. Not just today. Every day.</p>
-              <p>Thank you for being my person, my joy, and my favourite plot twist. I love you, Mama Trevor.</p>
-            </div>
-            <p class="letter-signoff script-font">Forever your biggest admirer,<br><span>Your Yugah <b>♥</b></span></p>
-            <span class="letter-corner letter-corner--one" aria-hidden="true"></span>
-            <span class="letter-corner letter-corner--two" aria-hidden="true"></span>
-          </article>
-        </section>
+  <section class="page sky">
+    <h2>Reasons I adore you</h2>
+    <p>Tap one. There's a little something waiting.</p>
+    <div class="reasons">
+      <details><summary>Your smile</summary><p>It can turn the most ordinary day into my favourite one.</p></details>
+      <details><summary>Your personality</summary><p>Every little thing that makes you unmistakably, beautifully you.</p></details>
+      <details><summary>The little things</summary><p>The thoughtful, caring details you may not even realise I notice.</p></details>
+      <details><summary>The way you feel</summary><p>Like a deep breath, a safe place, and a reason to grin for no reason.</p></details>
+      <details><summary>All of you</summary><p>Not just the easy-to-love parts. Every part. Always.</p></details>
+    </div>
+  </section>
 
-        <section class="finale section-dark" id="finale" aria-labelledby="finale-title">
-          <div class="finale-backdrop" aria-hidden="true"></div>
-          <div class="finale-content">
-            <p class="eyebrow reveal">And before you go...</p>
-            <h2 id="finale-title" class="reveal">One last thing,<br><em>Lasty...</em></h2>
-            <figure class="final-photo photo-frame reveal">
-              <div class="photo-frame__image"><img data-photo="finale" alt="A favourite final photograph of Anna" loading="lazy"></div>
-              <figcaption><span>my always</span><span class="caption-heart">♥</span></figcaption>
-            </figure>
-            <p class="final-quote reveal">If I had a thousand lifetimes,<br>I'd still hope to meet you<br>in every single one.</p>
-            <p class="final-thanks reveal">Thank you for being you, Anna. <span>♥</span></p>
-            <button class="button button--light reveal" id="kiss-button" type="button">Send me a kiss <span aria-hidden="true">💋</span></button>
-            <p class="kiss-response script-font" id="kiss-response" aria-live="polite"></p>
-          </div>
-          <div class="petal-layer" id="petal-layer" aria-hidden="true"></div>
-        </section>
-        <footer class="site-footer">
-          <p>Made for Anna, with all my heart <span>♥</span></p>
-          <a href="#home" aria-label="Back to the beginning">Back to the beginning ↑</a>
-        </footer>
-      </div>
-    </main>
-    <dialog class="lightbox" id="lightbox" aria-label="Photo">
-      <form method="dialog"><button type="submit" aria-label="Close photo">×</button></form>
-      <img alt="">
-    </dialog>
-    <div class="progress" aria-hidden="true"></div>
-  </body>
+  <section class="page red centre">
+    <h2>Hey Mama Trevor, can I tell you something?</h2>
+    <button class="pill" type="button" id="tell">Tell me something! ✦</button>
+    <p class="hand big" id="message" aria-live="polite">I have a few things on my mind...</p>
+  </section>
+
+  <section class="page paper letter">
+    <h2>To my beautiful Anna.</h2>
+    <p>My beautiful Anna,</p>
+    <p>I hope you know how grateful I am that you're in my life. You bring a kind of warmth that stays with me long after the moment has passed. Even the simplest things feel a little brighter when I get to share them with you.</p>
+    <p>I admire your heart, your spirit, and all the little things that make you who you are. You make me laugh, you make me think, and somehow you make the world feel like a gentler place.</p>
+    <p>Whenever you need a reminder, come back to this: you are cherished, you are appreciated, and you are so very special to me. Not just today. Every day.</p>
+    <p>Thank you for being my person, my joy, and my favourite plot twist. I love you, Mama Trevor.</p>
+    <p class="hand big">Forever your biggest admirer,<br>Your Yugah ♥</p>
+  </section>
+
+  <section class="page ink centre">
+    <h2>One last thing, Lasty...</h2>
+    <!-- Add images/anna-6.jpg and it appears here. -->
+    <figure class="print"><img src="images/anna-6.jpg" alt="A favourite photograph of Anna" onerror="this.parentElement.remove()"><figcaption>my always</figcaption></figure>
+    <p class="quote">If I had a thousand lifetimes, I'd still hope to meet you in every single one.</p>
+    <p>Thank you for being you, Anna. ♥</p>
+    <button class="pill" type="button" id="kiss">Send me a kiss 💋</button>
+    <p class="hand" id="kissed" aria-live="polite"></p>
+    <button class="link" type="button" id="restart">Back to the beginning</button>
+  </section>
+
+  <nav class="controls" id="controls" aria-label="Pages">
+    <button type="button" id="back" aria-label="Previous page">‹</button>
+    <button type="button" id="forward" aria-label="Next page">›</button>
+  </nav>
+</main>
+</body>
 </html>
