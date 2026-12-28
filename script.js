@@ -136,7 +136,69 @@ function setupKiss() {
   });
 }
 
+// Tap (or press Enter on) a photo to see it full screen.
+function setupLightbox() {
+  const box = document.querySelector("#lightbox");
+  if (!box.showModal) return;
+  const big = box.querySelector("img");
+  document.querySelectorAll("img[data-photo]").forEach((image) => {
+    const frame = image.parentElement;
+    frame.tabIndex = 0;
+    frame.setAttribute("role", "button");
+    frame.setAttribute("aria-label", `View photo: ${image.alt}`);
+    const open = () => {
+      big.src = image.src;
+      big.alt = image.alt;
+      box.showModal();
+    };
+    frame.addEventListener("click", open);
+    frame.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter" && event.key !== " ") return;
+      event.preventDefault();
+      open();
+    });
+  });
+  box.addEventListener("click", () => box.close());
+}
+
+// A little reward once every reason card has been turned.
+function setupCardReward() {
+  const cards = [...document.querySelectorAll(".reason-card")];
+  const output = document.querySelector("#cards-complete");
+  const seen = new Set();
+  cards.forEach((card) => {
+    card.addEventListener("click", () => {
+      seen.add(card);
+      if (seen.size === cards.length) output.textContent = "You found all five ♥";
+    });
+  });
+}
+
+// Petals fall once, the first time she reaches the end.
+function setupFinalePetals() {
+  if (reducedMotion || !("IntersectionObserver" in window)) return;
+  const layer = document.querySelector("#petal-layer");
+  const observer = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting || intro.hidden === false) return;
+    observer.disconnect();
+    for (let index = 0; index < 20; index += 1) {
+      const petal = document.createElement("span");
+      petal.className = "petal";
+      petal.style.left = `${Math.random() * 100}%`;
+      petal.style.animationDuration = `${4 + Math.random() * 4}s`;
+      petal.style.animationDelay = `${Math.random() * 2}s`;
+      petal.style.setProperty("--sway", `${Math.round(Math.random() * 180 - 90)}px`);
+      layer.append(petal);
+      window.setTimeout(() => petal.remove(), 10500);
+    }
+  }, { threshold: 0.35 });
+  observer.observe(document.querySelector("#finale"));
+}
+
 installPhotos();
+setupLightbox();
+setupCardReward();
+setupFinalePetals();
 setupCards();
 setupPlayfulness();
 setupKiss();
