@@ -203,3 +203,20 @@ setupCards();
 setupPlayfulness();
 setupKiss();
 openButton.addEventListener("click", openSurprise);
+
+// Card positions for the fanned layout.
+document.querySelectorAll(".reason-card").forEach((card, index) => card.style.setProperty("--i", index));
+
+// Tap anywhere in the night sky to leave a heart.
+document.querySelector("#finale").addEventListener("click", (event) => {
+  if (event.target.closest("button, figure")) return;
+  const section = event.currentTarget;
+  const box = section.getBoundingClientRect();
+  const heart = document.createElement("span");
+  heart.className = "tap-heart";
+  heart.textContent = "♥";
+  heart.style.left = `${event.clientX - box.left}px`;
+  heart.style.top = `${event.clientY - box.top}px`;
+  section.append(heart);
+  window.setTimeout(() => heart.remove(), 1400);
+});
