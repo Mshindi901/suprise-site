@@ -292,3 +292,5 @@ main, .experience { position: relative; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+.memories .section-heading h2 em { color: var(--rose-gold); }
+.final-photo[hidden] + .final-quote { margin-top: 2.2rem; }
