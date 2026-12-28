@@ -20,20 +20,12 @@ function installPhotos() {
       throw new Error(`No image configured for "${image.dataset.photo}".`);
     }
 
-    image.src = source;
+    // If a photo file is missing, hide its frame so Anna never sees a gap.
     image.addEventListener("error", () => {
-      const frame = image.closest(".photo-frame__image");
-      if (!frame || frame.classList.contains("is-missing")) return;
-      frame.classList.add("is-missing");
-      image.remove();
-      const note = document.createElement("p");
-      note.className = "missing-note";
-      note.textContent = "A place for one more favourite memory.";
-      const hint = document.createElement("span");
-      hint.textContent = `Add ${source} to complete this picture`;
-      note.append(hint);
-      frame.append(note);
+      const frame = image.closest(".photo-frame");
+      if (frame) frame.hidden = true;
     }, { once: true });
+    image.src = source;
   });
 }
 
@@ -42,6 +34,7 @@ function openSurprise() {
   intro.classList.add("is-opening");
   experience.classList.add("is-visible");
   experience.setAttribute("aria-hidden", "false");
+  setupReveal();
   window.setTimeout(() => {
     intro.hidden = true;
     document.body.classList.remove("is-locked");
@@ -144,7 +137,6 @@ function setupKiss() {
 }
 
 installPhotos();
-setupReveal();
 setupCards();
 setupPlayfulness();
 setupKiss();
